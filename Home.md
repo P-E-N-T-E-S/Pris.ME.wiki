@@ -19,6 +19,6 @@ Comandos da VM do Python
 
 
 * Instalalndo Dependencias
-`pip install - r requirements.txt`
+`pip install -r requirements.txt`
 * Atualizando Dependencias
 `pip freeze > requirements.txt`
